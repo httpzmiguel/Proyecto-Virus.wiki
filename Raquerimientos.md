@@ -1,8 +1,6 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1><span>Requerimientos funcionales</span></h1>
-N.º | Requerimiento
--- | --
+#Requerimientos
+|Nro|Descripción|
+|-|-|-|
 RF-01 | El sistema debe permitir registrar entre 2 y 6 jugadores.
 RF-02 | El sistema debe permitir iniciar una nueva partida.
 RF-03 | El sistema debe crear y barajar el mazo de cartas.
